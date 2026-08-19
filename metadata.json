@@ -1,0 +1,6 @@
+{
+  "name": "FlipBook Reader",
+  "description": "画像を先頭数字順で並べ替え、滑らかなアニメーションと高速な非同期プリロードでペラペラめくれる電子書籍・フリップブックビューアー",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
